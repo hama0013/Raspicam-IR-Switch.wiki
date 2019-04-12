@@ -1,7 +1,7 @@
 # https://hama0013.github.io/Raspicam-IR-Switch/
 MotionEye is a great tool for building a surveillance camera. The only problem is the missing IR switching functionality but can be simply integrated via Python programming by using a switchable	IR-filter camera over GPIO-port. Additionally an external IR spot light can/should be used for night recordings/views. I recommend	something like this:
 ![ScreenShot](https://github.com/hama0013/Raspicam-IR-Switch/blob/master/pic_small/irspotlight.png)
-What do we need?:
+****What do we need?:
 RaspberryPi CSI camera with switchable IR activation port. I recommend this one from Banggood: (It can be used any other one, but note the possibility to connect an activation hardware line with 3.3V support)
 ![ScreenShot](https://github.com/hama0013/Raspicam-IR-Switch/blob/master/pic_small/2019-04-11%2022_09_09-geekworm%20camera%20with%20ir-cut%20function%20for%20raspberry%20pi%203b_%202b_%20b+_%20a+_%20zero%20avail.png)
 
